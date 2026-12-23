@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Tumble GP — a pocket kart racer</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #17351f; overflow: hidden;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+    background: radial-gradient(120% 120% at 50% 0%, #2c6e3e 0%, #17351f 70%); }
+  canvas { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block;
+    box-shadow: 0 18px 60px rgba(0,0,0,.55); border-radius: 6px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
